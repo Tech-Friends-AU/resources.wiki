@@ -1,0 +1,1 @@
+Welcome to the Tech Friends wiki! Tech Friends is a collective of smart, angry people working in tech or tech-related fields who care about social issues (like BLM and racial inequality, surveillance, climate change, feminism…) and want to make the world a bit less shit.
