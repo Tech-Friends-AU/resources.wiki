@@ -17,3 +17,5 @@ Movement Building
 * Meeting Practices
 * Consensus Based Decision Making
 * Volunteer Management Strategies
+
+Sovereignty
