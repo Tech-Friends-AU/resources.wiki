@@ -1,5 +1,5 @@
 Meta
-* Mission
+* [Mission](https://github.com/Tech-Friends-AU/resources/wiki/Mission)
 * Our Projects
 
 Tech Learning
